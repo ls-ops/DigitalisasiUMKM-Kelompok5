@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+**/secrets.h
+
+# Build output and editor files
+dist/
+build/
+.pio/
+.arduino/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db

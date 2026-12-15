@@ -9,5 +9,5 @@ Proyek ini bertujuan mendukung digitalisasi operasional dan pencatatan UMKM mela
 | Nama Lengkap | NIM | Peran |
 | :--- | :--- | :--- |
 | Muhammad Lutfi Ari Saputra | 230102068 | Ketua / Backend / Microcontroller |
-| [Nama Anggota 2] | [NIM] | Backend / Dokumentasi |
-| [Nama Anggota 3] | [NIM] | Microcontroller / Hardware |
+| Abdurrahman Lunny Irham | 230102004 | Backend / Dokumentasi |
+| Muhammad Fathi Ulumuddin | 230102086 | Microcontroller / Hardware |

@@ -4,6 +4,12 @@ npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
 
+# Laravel
+vendor/
+backend/storage/*.key
+backend/public/hot
+backend/public/build/
+
 # Environment and local secrets
 .env
 .env.*
